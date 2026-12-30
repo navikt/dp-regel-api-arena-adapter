@@ -15,7 +15,7 @@ application {
 }
 
 val prometheusVersion = "0.16.0"
-val kafkaVersion = "8.4.1-ce"
+val kafkaVersion = "8.4.2-ce"
 val ktorVersion = "3.6.3"
 dependencies {
     implementation(kotlin("stdlib"))
